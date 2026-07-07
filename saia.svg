@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#F5EFE6"/><stop offset="1" stop-color="#d8c6aa"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="20" stdDeviation="18" flood-opacity=".25"/></filter></defs>
+<rect width="900" height="900" fill="#0b0b0b"/><rect x="50" y="50" width="800" height="800" rx="55" fill="url(#g)"/>
+<circle cx="710" cy="170" r="70" fill="#C9A227" opacity=".25"/><text x="90" y="145" font-family="Georgia, serif" font-size="58" fill="#000">CS</text>
+<g filter="url(#s)"><path d="M270 305 C360 250 540 250 630 305 L585 700 H315 Z" fill="#111"/><path d="M330 305 L390 220 H510 L570 305" fill="#161616"/><path d="M348 370 H552" stroke="#C9A227" stroke-width="10" stroke-linecap="round"/><path d="M370 445 H530" stroke="#F5EFE6" stroke-width="7" opacity=".8"/><path d="M390 520 H510" stroke="#F5EFE6" stroke-width="7" opacity=".55"/></g>
+<text x="90" y="785" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#000">Saia Satin Black</text><text x="90" y="830" font-family="Arial, sans-serif" font-size="24" fill="#6b5a3a">Feminino</text></svg>
